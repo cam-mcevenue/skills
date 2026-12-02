@@ -2,7 +2,7 @@
 
 Writes the Feature Sheet, in `06-draft-feature-sheet.md`. The first prose in the folder.
 
-**Reads:** every earlier file; from `ai-docs/prose/listings/`, `CONVENTIONS.md`, `HARD-RULES.md`, `STRUCTURE.md`, the examples `examples/INDEX.md` links, and the Style named in `04-brief.md`; the voice its `CONVENTIONS.md` names, as [[prose-voice]] says.
+**Reads:** every earlier file; from `ai-docs/prose/listings/`, `CONVENTIONS.md`, `HARD-RULES.md`, `STRUCTURE.md`, the Style named in `04-brief.md`; the voice its `CONVENTIONS.md` names, with that voice's `examples/listings/`, as [[prose-voice]] says.
 
 1. **Check the plan against the rules**: any Candidate in the Outline that a Convention or Hard Rule keeps out of the copy, or any Convention the Style pulls against, goes to the operator before writing.
 2. Write the **headline options**: as many as `STRUCTURE.md` asks, one per headline pattern in the Style.

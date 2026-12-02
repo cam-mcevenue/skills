@@ -11,7 +11,7 @@ Creates the listings content type in `ai-docs/prose/listings/`, with the shared 
 3. **`CONVENTIONS.md`.** Ask what always stays out of the copy, how neighbourhood and transit are named, and how weaker features are framed. Add `## MLS shorthand`, starting with `w/` for "with" and `&` for "and", plus any abbreviations the board's readers expect.
 4. **`HARD-RULES.md`.** Ask for the board's and regulator's advertising rules: restricted claims, required disclaimers, discriminatory language. Record each with its source, or `None recorded yet.`
 5. **`INTAKE.md`.** Write the template below, then go through it with the operator: rename the property types to the ones they list, add the sections their market needs (a local school system, a kind of transit, a building feature buyers ask about), and cut what never applies. Add it to the router: `- [INTAKE.md](./INTAKE.md): the questions Intake asks, by property type. Read at Intake and Research.`
-6. **`styles/`.** Ask for real published listings, save them in `examples/`, and add each to `examples/INDEX.md`. With examples, extract one Style per kind of listing they show; without, write `styles/provisional.md` from the operator's description, marked provisional. Drafting needs at least one Style.
+6. **`styles/`.** Ask for real published listings and whose they are. Save each, stripped, in its voice's `examples/listings/` (a writer with no voice yet gets one with [[prose-voice]]). With examples, extract one Style per kind of listing they show; without, write `styles/provisional.md` from the operator's description, marked provisional. Drafting needs at least one Style.
 
 **Done when** every file in the router exists, `STRUCTURE.md` has both limits, `styles/` has a Style, and the operator approves the setup.
 

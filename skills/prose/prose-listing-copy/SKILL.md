@@ -72,7 +72,7 @@ When the step's file is approved, set `status: approved`, name the next step, an
 When the operator says the listing is published:
 
 1. Write `final-feature-sheet.md` (the chosen headline, then the body) and `final-mls-remarks.md`, each with only the copy as published, and `published: <yyyy-mm-dd>` in its frontmatter.
-2. Add a row for the listing to `ai-docs/prose/listings/examples/INDEX.md`, linking both files.
+2. Link both files, with the address, from `examples/listings/INDEX.md` in the voice the listings `CONVENTIONS.md` names.
 
 A listing with both final files is done.
 

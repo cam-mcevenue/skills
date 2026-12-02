@@ -17,7 +17,6 @@ ai-docs/prose/
     ├── HARD-RULES.md
     ├── styles/
     └── examples/
-        └── INDEX.md
 ```
 
 ## Terms
@@ -53,7 +52,7 @@ Hard Rules always hold. When two Conventions, or a Convention and a Style, pull 
 - [CONVENTIONS.md](./CONVENTIONS.md): the Voice it's written in, rules for every piece, and the Avoid List. Read before drafting or reviewing.
 - [HARD-RULES.md](./HARD-RULES.md): outside constraints. Read before drafting or reviewing.
 - [styles/](./styles/): one file per Style. Read the one chosen for the piece.
-- [examples/](./examples/INDEX.md): real published pieces. Read when drafting or extracting a Style.
+- [examples/](./examples/): pieces kept for their Structure alone, in no voice. Read when planning the Order.
 ```
 
 A skill for the content type may add files; each gets a line in the router. A content type is a folder of the `prose` domain, not a domain: its terms go in `ai-docs/prose/GLOSSARY.md`, under a heading for the content type.
@@ -74,7 +73,7 @@ A skill for the content type may add files; each gets a line in the router. A co
 
 **`styles/<style>.md`**: one Style: its headline patterns, its flow, the Voice touches it allows, and its own Avoid List.
 
-**`examples/`**: real published pieces, client details stripped. Examples show the Style and Structure; they aren't rules. `INDEX.md` lists every one in a table, `| Piece | Style | Published | Copy |`, with relative links: to a file in `examples/` for a piece written before its skill, or to the final files a skill wrote elsewhere in the repo.
+**`examples/`**: pieces kept for their Structure alone, written in no voice the business uses, such as a competitor's. A piece's own examples come from its Voice: the files in `voices/<voice>/examples/<content-type>/` and the pieces its `INDEX.md` links. Read only the chosen Voice's, so another voice's writing never steers the piece.
 
 ## Setting up the domain
 
@@ -84,5 +83,5 @@ When `ai-docs/prose/` doesn't exist, create it with [[domain-create]] (name `pro
 
 1. If `ai-docs/prose/` doesn't exist, set up the domain first.
 2. Create `ai-docs/prose/<content-type>/` with every file above. Ask the operator for the `## Voice` settings; the Voice must exist under `voices/` first ([[prose-voice]]).
-3. Fill the files from the operator and any examples they have.
+3. Fill the files from the operator, and from the examples in its Voice's `examples/<content-type>/`.
 4. Add it to `ai-docs/prose/ROUTER.md`, with its calibration status: `- [<content-type>/](./<content-type>/ROUTER.md): <what it holds>. Open when writing one. <Calibrated, or what calibration still needs.>`

@@ -12,14 +12,14 @@ A **Voice** is how one person or business speaks on the page: personality, opini
 
 ## A voice's folder
 
-`ai-docs/prose/voices/<voice>/`, named for whose voice it is (`jane`, `team`, `acme-inc`):
+`ai-docs/prose/voices/<voice>/`, named for whose voice it is (`jane`, `team`, `acme-inc`). A voice can be someone outside the business whose writing you want to match, such as another agent's listings:
 
 - **`VOICE.md`**: a `Status:` line (calibrated, or what calibration still needs), then:
   - `## Verified`: each trait as one bullet, with a quote and the example it came from. Traits differ by kind of piece (warmer in email, measured under conflict); record the range, not one register.
   - `## Attribution Mode`: the default, and when the other applies.
   - `## Open questions`: what the examples can't settle.
 - **`CONVENTIONS.md`**: rules for this voice in every content type, ending in `## Avoid List`.
-- **`examples/`**: real pieces in this voice, one per file, any kind (emails count, though they aren't a content type). Frontmatter `kind:` and `summary:`. Strip client names, addresses and deal details before saving. `INDEX.md` lists each file with its kind and summary.
+- **`examples/<kind>/`**: this voice's pieces, a folder per kind of piece, named after its content type (`listings`, `newsletter`, `email`) even before that content type exists. Past pieces are files here, one per piece, with frontmatter `summary:`. Pieces a prose skill made stay in that skill's working folder, and `examples/<kind>/INDEX.md` links each one, so a piece's whole process stays in one place. A voice's examples are every file in its kind folders and every piece their `INDEX.md` links.
 
 `ai-docs/prose/voices/ROUTER.md` lists every voice: `- [<voice>/](./<voice>/VOICE.md): <whose voice>.`
 
@@ -31,13 +31,14 @@ A **Voice** is how one person or business speaks on the page: personality, opini
 
 ## Calibrate
 
-1. **Gather.** Ask for real pieces: site copy, newsletters, emails, posts. Save each in `examples/`, stripped.
-2. **Extract.** Read every example. Record each trait under `## Verified` with its quote and file, and note which kinds of piece it holds in.
+1. **Gather.** Ask for real pieces: site copy, newsletters, emails, posts. Strip client names, addresses and deal details, and save each in `examples/<kind>/`.
+2. **Extract.** Read [references/extract.md](references/extract.md), then read every example against it and record the traits it finds.
 3. **List the gaps** under `## Open questions`: pet words and words to avoid, where the humour stops, how the register shifts, anything the examples contradict.
 4. **Grill** the operator on the open questions with [[grill-me]], a round at a time. Each answer moves to `## Verified`, the Conventions, or the Avoid List.
-5. Update `Status:`.
+5. **Test** the voice with the blind test in `extract.md`.
+6. Update `Status:`.
 
-**Done when** every open question is answered or the operator leaves it open on purpose, and the operator approves `VOICE.md` and `CONVENTIONS.md`.
+**Done when** every open question is answered or the operator leaves it open on purpose, the blind test's corrections are recorded, and the operator approves `VOICE.md` and `CONVENTIONS.md`.
 
 ## Write in a voice
 
