@@ -2,7 +2,7 @@
 
 Cuts the final Feature Sheet down to MLS Remarks, in `08-draft-mls-remarks.md`.
 
-**Reads:** `final-feature-sheet.md`, `04-brief.md`, `05-outline.md`; from `ai-docs/prose/listings/`, `STRUCTURE.md` (for the character limit) and `CONVENTIONS.md`.
+**Reads:** `final-feature-sheet.md`, `04-brief.md`, `05-outline.md`; from `work/prose/_ai-docs/listings/`, `STRUCTURE.md` (for the character limit) and `CONVENTIONS.md`.
 
 1. Keep the Hook and every Emphasis item from the Brief. Trim from what carries the least: amenity detail first, then secondary neighbourhood detail, then descriptive words that repeat a point already made.
 2. Use the shorthand in the listings Conventions' `## MLS shorthand` where it saves characters.

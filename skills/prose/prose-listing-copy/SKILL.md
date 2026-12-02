@@ -10,7 +10,7 @@ Turns a property into its Feature Sheet and MLS Remarks in nine steps. Each step
 
 ## Docs
 
-Everything about the business lives in `ai-docs/prose/`: the listings content type in `listings/`, and the voice its `CONVENTIONS.md` names. Once setup has run, read `ai-docs/prose/ROUTER.md`, `ai-docs/prose/GLOSSARY.md` and `ai-docs/prose/listings/ROUTER.md` before any step. Each step's reference names the files it needs from there.
+Everything about the business lives in `work/prose/_ai-docs/`: the listings content type in `listings/`, and the voice its `CONVENTIONS.md` names. Once setup has run, read `work/prose/_ai-docs/ROUTER.md`, `work/prose/_ai-docs/GLOSSARY.md` and `work/prose/_ai-docs/listings/ROUTER.md` before any step. Each step's reference names the files it needs from there.
 
 ## Vocabulary
 
@@ -64,7 +64,7 @@ Until `06-draft-feature-sheet.md`, every file is terse bullets: one fact or deci
 
 ## Find the step
 
-1. If `ai-docs/prose/listings/` doesn't exist, set it up first: read [references/00-setup.md](references/00-setup.md).
+1. If `work/prose/_ai-docs/listings/` doesn't exist, set it up first: read [references/00-setup.md](references/00-setup.md).
 2. If the operator named a step ("redo the Brief"), that is the step.
 3. Otherwise, walk the table in order: the first file that is missing, `draft` or `stale` is the step. `approved` and `skipped` count as done.
 4. Read that step's reference in full and every earlier file in the folder, then work through the reference.

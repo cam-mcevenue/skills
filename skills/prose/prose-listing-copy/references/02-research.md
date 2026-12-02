@@ -4,7 +4,7 @@ Finds what the operator didn't supply about the location, and the building for a
 
 A **red flag** is anything on public record a buyer or tenant would want to know before committing: a fire, flood or other damage, a crime at the address, a grow-op, a building's special assessment or lawsuit. It is for the operator, never for the copy unless they decide it should be.
 
-**Reads:** `01-intake.md`, `02-research.md` if Intake started it, and `ai-docs/prose/listings/INTAKE.md`.
+**Reads:** `01-intake.md`, `02-research.md` if Intake started it, and `work/prose/_ai-docs/listings/INTAKE.md`.
 
 1. Ask whether to run research. If the operator declines:
    - and Intake left no Findings: write `02-research.md` with `status: skipped` and stop;

@@ -2,7 +2,7 @@
 
 **From the content type's docs to an approved piece.** The input is what to write: a listing, an issue of the newsletter, a caption.
 
-1. Find the content type in `ai-docs/prose/ROUTER.md`. None fits: say so, and offer Set up prose.
+1. Find the content type in `work/prose/_ai-docs/ROUTER.md`. None fits: say so, and offer Set up prose.
 2. A content type with a skill: hand the piece to it. A listing's Feature Sheet or MLS Remarks → [[prose-listing-copy]]. Stop here.
 3. Work in `work/prose/<content-type>/<slug>/`, with the slug from the piece's subject or date.
 4. Read every file the content type's router lists, and the Style that fits the piece. Agree the Order with the operator, unless `STRUCTURE.md` fixes one.

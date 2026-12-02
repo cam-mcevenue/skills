@@ -1,22 +1,27 @@
-# Prose domain layout
+# Prose directory layout
 
-The fixed layout of `ai-docs/prose/`, and the terms its files are written in. `voices/` and each content type keep their own router: voices come and go, and a skill for a content type may add files.
+The fixed layout of `work/prose/`: its `_ai-docs/`, what agents know about the business's writing, and the work folders beside it, plus the terms its files are written in. `voices/` and each content type keep their own router: voices come and go, and a skill for a content type may add files.
 
 ```text
-ai-docs/prose/
-├── ROUTER.md
-├── GLOSSARY.md
-├── _adrs/
-├── voices/
+work/prose/
+├── _ai-docs/
 │   ├── ROUTER.md
-│   └── <voice>/            # see [[prose-voice]]
+│   ├── GLOSSARY.md
+│   ├── _adrs/
+│   ├── voices/
+│   │   ├── ROUTER.md
+│   │   └── <voice>/            # see [[prose-voice]]
+│   └── <content-type>/
+│       ├── ROUTER.md
+│       ├── STRUCTURE.md
+│       ├── CONVENTIONS.md
+│       ├── HARD-RULES.md
+│       ├── styles/
+│       └── examples/
+├── _inbox/
+├── _scratchpad/
 └── <content-type>/
-    ├── ROUTER.md
-    ├── STRUCTURE.md
-    ├── CONVENTIONS.md
-    ├── HARD-RULES.md
-    ├── styles/
-    └── examples/
+    └── <slug>/                 # one piece's working files and finals
 ```
 
 ## Terms
@@ -55,7 +60,7 @@ Hard Rules always hold. When two Conventions, or a Convention and a Style, pull 
 - [examples/](./examples/): pieces kept for their Structure alone, in no voice. Read when planning the Order.
 ```
 
-A skill for the content type may add files; each gets a line in the router. A content type is a folder of the `prose` domain, not a domain: its terms go in `ai-docs/prose/GLOSSARY.md`, under a heading for the content type.
+A skill for the content type may add files; each gets a line in the router. A content type's terms go in `work/prose/_ai-docs/GLOSSARY.md`, under a heading for the content type.
 
 **`STRUCTURE.md`**: each deliverable with its length, marked hard or soft, then `## Order`: the fixed Order, or how each piece's is decided.
 
@@ -75,13 +80,13 @@ A skill for the content type may add files; each gets a line in the router. A co
 
 **`examples/`**: pieces kept for their Structure alone, written in no voice the business uses, such as a competitor's. A piece's own examples come from its Voice: the files in `voices/<voice>/examples/<content-type>/` and the pieces its `INDEX.md` links. Read only the chosen Voice's, so another voice's writing never steers the piece.
 
-## Setting up the domain
+## Setting up the area
 
-When `ai-docs/prose/` doesn't exist, create it with [[domain-create]] (name `prose`). Then add `voices/ROUTER.md`, headed `# Voices`, and list it in `ai-docs/prose/ROUTER.md`: `- [voices/](./voices/ROUTER.md): every voice the business writes in. Read before drafting.`
+When `work/prose/` doesn't exist, create it with [[area-create]] (name `prose`). Then add `voices/ROUTER.md`, headed `# Voices`, and list it in `work/prose/_ai-docs/ROUTER.md`: `- [voices/](./voices/ROUTER.md): every voice the business writes in. Read before drafting.`
 
 ## Adding a content type
 
-1. If `ai-docs/prose/` doesn't exist, set up the domain first.
-2. Create `ai-docs/prose/<content-type>/` with every file above. Ask the operator for the `## Voice` settings; the Voice must exist under `voices/` first ([[prose-voice]]).
+1. If `work/prose/` doesn't exist, set up the area first.
+2. Create `work/prose/_ai-docs/<content-type>/` with every file above. Ask the operator for the `## Voice` settings; the Voice must exist under `voices/` first ([[prose-voice]]).
 3. Fill the files from the operator, and from the examples in its Voice's `examples/<content-type>/`.
-4. Add it to `ai-docs/prose/ROUTER.md`, with its calibration status: `- [<content-type>/](./<content-type>/ROUTER.md): <what it holds>. Open when writing one. <Calibrated, or what calibration still needs.>`
+4. Add it to `work/prose/_ai-docs/ROUTER.md`, with its calibration status: `- [<content-type>/](./<content-type>/ROUTER.md): <what it holds>. Open when writing one. <Calibrated, or what calibration still needs.>`

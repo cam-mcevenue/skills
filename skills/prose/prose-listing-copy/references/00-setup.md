@@ -1,8 +1,8 @@
 # Set up listings
 
-Creates the listings content type in `ai-docs/prose/listings/`, with the shared content-type layout plus what listings need. Runs once per repo, before the first listing.
+Creates the listings content type in `work/prose/_ai-docs/listings/`, with the shared content-type layout plus what listings need. Runs once per repo, before the first listing.
 
-1. **The content type.** Add `listings` as `DOMAIN-LAYOUT.md` in [[mode-prose]] says under Adding a content type. A Voice must exist first; if `ai-docs/prose/voices/` is empty, create one with [[prose-voice]]. In the `## Voice` settings, propose Voice Weight `low` and Attribution Mode `none`: listings speak about the home, and Conventions lead.
+1. **The content type.** Add `listings` as `DIRECTORY-LAYOUT.md` in [[mode-prose]] says under Adding a content type. A Voice must exist first; if `work/prose/_ai-docs/voices/` is empty, create one with [[prose-voice]]. In the `## Voice` settings, propose Voice Weight `low` and Attribution Mode `none`: listings speak about the home, and Conventions lead.
 2. **`STRUCTURE.md`.** Ask, and record under `## Deliverables`:
    - the Feature Sheet's target length in characters including spaces (a soft limit), and how many headline options to offer;
    - the MLS Remarks limit, in characters including spaces, from the board (a hard limit).
