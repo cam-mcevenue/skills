@@ -32,6 +32,7 @@ A **mode** is a way of working, started with a command at the top of a session: 
 
 - **Start a mode first**, unless the work is general and uses only core skills: those also run on their own, by typing their command.
 - **Engineering and stack skills run only under `/mode-engineering`.** Stacks have no mode of their own. When the agent wants a stack skill that isn't installed, it says so once and asks whether to install it or carry on.
+- **Drop files in `work/_inbox/`** and tell the agent what they are: it proposes where each belongs and moves it. What agents produce lives in `work/<domain>/`; `ai-docs/` holds only what they know.
 - **One mode per session.** To switch, or when a session fills up, `/handoff` to a fresh one. Handing off replaces compaction.
 - **Not sure what comes next?** `/mode-engineering-help` maps the flows and skills.
 

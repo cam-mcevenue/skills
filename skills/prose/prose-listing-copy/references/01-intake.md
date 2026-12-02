@@ -16,8 +16,8 @@ Ask these four in one short message:
 Then set up:
 
 - In a git repo, check for uncommitted changes (ask before going on if there are any), then create and switch to the branch `listing/<slug>` from the default branch.
-- Create the listing folder and its `images/` folder. Ask for photos and the floor plan to be saved there.
-- Photos stay out of git: if the repo's `.gitignore` lacks `listings/*/images/`, add it.
+- Create the listing folder and its `images/` folder. Ask for photos and the floor plan, in `images/` or dropped in `work/_inbox/`.
+- Photos stay out of git: if the repo's `.gitignore` lacks `work/prose/listings/*/images/`, add it.
 
 ## 2. How to answer
 

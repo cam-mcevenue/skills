@@ -35,7 +35,7 @@ Everything about the business lives in `ai-docs/prose/`: the listings content ty
 
 ## The listing folder
 
-`listings/<slug>/` at the repo root, where the slug is the address in lowercase with hyphens, unit last: `45-southport-st-1007`. Each step writes the file named after its reference:
+`work/prose/listings/<slug>/`, where the slug is the address in lowercase with hyphens, unit last: `45-southport-st-1007`. Each step writes the file named after its reference:
 
 | Step | Reference and file |
 |---|---|

@@ -8,13 +8,13 @@ disable-model-invocation: true
 
 If `../core-skills/SKILL.md` isn't already in this session, read it first. It says where skills live.
 
-Everything about the business (its entities, accounts, advisors, decisions and procedures) lives in the repo's `ai-docs/finance/`. This mode holds only the ways of working.
+Everything about the business (its entities, accounts, advisors, decisions and procedures) lives in the repo's `ai-docs/finance/`; its ledger exports, tasks and outputs in `work/finance/`. This mode holds only the ways of working.
 
 ## Rules
 
 - Starting any agent → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. Name the skills the task needs in double brackets, like [[tdd]].
-- Reading or writing under `ai-docs/finance/` → read `DOMAIN-LAYOUT.md` in this skill's folder.
-- Documents to process arrive in `_input/` at the repo root; artifacts for the operator go to `_output/`. Both are gitignored working folders, never docs.
+- Reading or writing under `ai-docs/finance/` or `work/finance/` → read `DOMAIN-LAYOUT.md` in this skill's folder.
+- Documents to process arrive in `work/_inbox/`; artifacts for the operator go to `work/finance/output/`.
 
 ## Procedures
 

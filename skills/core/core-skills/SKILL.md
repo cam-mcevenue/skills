@@ -15,6 +15,12 @@ Bundled skills named in double brackets, like [[tdd]], are files: read `../<name
 
 A skill missing from disk isn't installed. In the main session, tell the operator once and ask: install it and retry, or carry on without it. As a worker, carry on and name the missing skill in your report.
 
+## Work and inbox
+
+`ai-docs/` holds what agents know. What they produce (drafts, working steps, final copy, reports) lives in `work/<domain>/` at the repo root, named for the `ai-docs/` domain it belongs to, even in a repo with one domain. Create a folder the first time it's needed.
+
+`work/_inbox/` is where the operator drops files without sorting them: photos, a filled-in questionnaire, past pieces, documents to process. When the operator points you there, propose where each file belongs (a folder under `work/`, a place in `ai-docs/`, or wherever a skill keeps it) and move it once they confirm. A file you can't place stays, and you ask about it. The inbox is gitignored: add `work/_inbox/` to `.gitignore` if it's missing.
+
 ## Triggers
 
 - Domain terms, a glossary, an ADR, or a folder added, renamed or removed under `ai-docs/` → [[domain-modeling]]
