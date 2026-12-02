@@ -79,10 +79,6 @@ Context for `use-issue-tracker` in this repo. The skill defines the workflow; th
 **Repo:** <owner/name>
 **Fork:** <yes|no>
 
-## Area labels
-
-None yet: `/area-create` adds them.
-
 ## Notes
 ```
 

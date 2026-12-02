@@ -75,4 +75,4 @@ Off the playbooks entirely.
 
 ## Precondition
 
-**`/ai-docs-setup`**: run once per repo to scaffold `ai-docs/`, the glossary, routers and ADRs the other skills read and write. Add domains with **`/domain-create`**. Issues go to GitHub through `use-issue-tracker`, with nothing to configure.
+**`/ai-docs-setup`**: run once per repo to scaffold `ai-docs/`, the glossary, routers and ADRs the other skills read and write. Issues go to GitHub through `use-issue-tracker`, with nothing to configure.

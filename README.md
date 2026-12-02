@@ -47,7 +47,7 @@ Skills marked _(reference)_ have no command: modes and other skills read them.
 For any repo, code or not.
 
 - **ai-docs-setup**: scaffold `ai-docs/` (router, glossary, ADR folder, issue tracker context) and the repo's GitHub labels.
-- **area-create**: add an area in `work/<area>/`: its `_ai-docs/` router and glossary, its inbox and scratchpad, and optionally its issue tracker label.
+- **area-create**: add an area in `work/<area>/`: its `_ai-docs/` router and glossary, its inbox and scratchpad.
 - **core-skills** _(reference)_: where skills live and when to read the core ones.
 - **domain-modeling**: build and sharpen the domain model in `ai-docs/`: glossaries, ADRs, routers.
 - **grill-me**: a relentless interview to sharpen a plan or design.
