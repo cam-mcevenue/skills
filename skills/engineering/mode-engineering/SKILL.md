@@ -10,12 +10,12 @@ If `../core-skills/SKILL.md` isn't already in this session, read it first. It sa
 
 ## Rules
 
-- Starting any agent → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. Name in bold the skills the task needs.
-- TypeScript work: writing, reviewing, running, or changing packages, scripts or dependencies → **typescript**
+- Starting any agent → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. Name the skills the task needs in double brackets, like [[tdd]].
+- TypeScript work: writing, reviewing, running, or changing packages, scripts or dependencies → [[typescript]]
 
 ## Principles
 
-These add to the principles in **core-skills**, under its rules.
+These add to the principles in [[core-skills]], under its rules.
 
 - **Type System Discipline.** Designing types or a signature.
 - **Boundary Discipline.** Wiring validation, error handling or an adapter where data enters the process.

@@ -123,7 +123,7 @@ description: <one sentence>
 
 ## Decisions
 
-Finance decisions use this format in `_adrs/`, in place of the **domain-modeling** skill's ADR format:
+Finance decisions use this format in `_adrs/`, in place of [[domain-modeling]]'s ADR format:
 
 ```md
 ---
@@ -161,7 +161,7 @@ A procedure is a folder, `procedures/[ENTITY_]<slug>/`, shaped like a skill: `PR
 
 **<What it does and where it ends, in one line.>**
 
-1. <A step. Name each skill it uses in bold, and each file it reads or writes by its path.>
+1. <A step. Name each skill it uses in double brackets, and each file it reads or writes by its path.>
 2. ...
 
 **Reply:** <what the final report must contain.>

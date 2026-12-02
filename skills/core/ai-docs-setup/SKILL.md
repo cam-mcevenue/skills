@@ -114,7 +114,7 @@ None yet: `/domain-create` adds them.
 ## Notes
 ```
 
-**The GitHub labels**: read the **use-issue-tracker** skill, and create each label in its table with its meaning as the description: `gh label create <name> --description "<meaning>"`. A label that already exists stays as it is.
+**The GitHub labels**: read [[use-issue-tracker]], and create each label in its table with its meaning as the description: `gh label create <name> --description "<meaning>"`. A label that already exists stays as it is.
 
 **The agent docs section**, in the instructions file agents load: the pointer to `ai-docs/`.
 
