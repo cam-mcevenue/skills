@@ -32,4 +32,4 @@ The root glossary is headed `# Glossary`.
 
 ## Which glossary
 
-A term lives in exactly one glossary: the one in the docs folder whose work uses it. When two docs folders use a term to mean the same thing, one defines it and the other links to it. When it means different things in each, each defines its own.
+A term lives in exactly one glossary: the one in the docs folder whose work uses it. A term that means the same thing across a branch goes in the branch's shared glossary, when it has one; otherwise one docs folder defines it and the others link to it. A word that means different things in each folder is defined in each, and left out of the shared glossary.

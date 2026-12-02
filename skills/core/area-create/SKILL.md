@@ -48,21 +48,39 @@ work/*/_scratchpad/*
 !work/*/_scratchpad/.gitkeep
 ```
 
-**`work/ROUTER.md`**: add the area, creating the file if this is the first:
+**`work/ROUTER.md`**: add the area's line under `## Areas`:
 
 ```md
-# Work
-
 - [<name>/](./<name>/_ai-docs/ROUTER.md): <purpose>
 ```
 
-When the file is new, also add it to `ai-docs/ROUTER.md`:
+For the first area, create `work/` itself first:
 
-```md
-- [work/](../work/ROUTER.md): the areas of work outside the code. Open when a task is in one.
-```
+- **`work/ROUTER.md`**:
 
-The area's `_adrs/` folder comes later, with its first ADR.
+  ```md
+  # Work
+
+  - [GLOSSARY.md](./GLOSSARY.md): terms that mean the same thing in every area. Read before an area's own glossary.
+
+  ## Areas
+  ```
+
+- **`work/GLOSSARY.md`**:
+
+  ```md
+  # Work
+
+  ## Language
+  ```
+
+- **`ai-docs/ROUTER.md`** gets a line for it:
+
+  ```md
+  - [work/](../work/ROUTER.md): the areas of work outside the code. Open when a task is in one.
+  ```
+
+An `_adrs/` folder, the area's or `work/`'s, comes later, with its first ADR.
 
 ### If the area uses the issue tracker
 

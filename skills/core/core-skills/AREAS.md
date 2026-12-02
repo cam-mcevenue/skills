@@ -1,12 +1,14 @@
 # Areas
 
-An **area** is a self-contained part of the work, such as `finance` or `prose`, in `work/<area>/`. `work/ROUTER.md` lists each one, and `/area-create` adds them.
+An **area** is a self-contained part of the work, such as `finance` or `prose`, in `work/<area>/`. `/area-create` adds them.
 
-Start at your area's `_ai-docs/ROUTER.md`. A mode names its area. The area's mode lists any principles beyond those in `SKILL.md`.
+Your docs folder is your area's `_ai-docs/`. `work/` itself holds what every area shares: its `GLOSSARY.md` is the branch's shared glossary, and a decision that holds across areas goes in `work/_adrs/`. Read `work/GLOSSARY.md`, then start at your area's `_ai-docs/ROUTER.md`. A mode names its area. The area's mode lists any principles beyond those in `SKILL.md`.
 
 ```text
 work/
-├── ROUTER.md
+├── ROUTER.md          the shared glossary, and each area
+├── GLOSSARY.md        terms that mean the same thing in every area
+├── _adrs/             decisions that hold across areas, from the first one
 └── <area>/
     ├── _ai-docs/      what agents know about the area
     ├── _inbox/        where the operator drops files without sorting them
