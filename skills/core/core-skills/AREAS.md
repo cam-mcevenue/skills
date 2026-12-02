@@ -14,7 +14,7 @@ work/
     └── …              what agents produce for the area, as its mode lays out
 ```
 
-`_inbox/` and `_scratchpad/` are gitignored: add `work/*/_inbox/` and `work/*/_scratchpad/` to `.gitignore` if they're missing.
+Everything in `_inbox/` and `_scratchpad/` is gitignored, except a `.gitkeep` in each.
 
 ## The inbox
 

@@ -24,7 +24,7 @@ npx skills@latest update
 
 `update` refreshes installed skills only; re-run `add` to pick up skills added here later.
 
-Then, in each repo, run `/ai-docs-setup` once to scaffold `ai-docs/` and the GitHub labels, and add domains with `/domain-create`.
+Then, in each repo, run `/ai-docs-setup` once to scaffold `ai-docs/` and the GitHub labels, and add areas with `/area-create`.
 
 ## Modes
 
@@ -47,8 +47,8 @@ Skills marked _(reference)_ have no command: modes and other skills read them.
 For any repo, code or not.
 
 - **ai-docs-setup**: scaffold `ai-docs/` (router, glossary, ADR folder, issue tracker context) and the repo's GitHub labels.
+- **area-create**: add an area in `work/<area>/`: its `_ai-docs/` router and glossary, its inbox and scratchpad, and optionally its issue tracker label.
 - **core-skills** _(reference)_: where skills live and when to read the core ones.
-- **domain-create**: add a domain to `ai-docs/`: its router, glossary, and optionally its issue tracker label.
 - **domain-modeling**: build and sharpen the domain model in `ai-docs/`: glossaries, ADRs, routers.
 - **grill-me**: a relentless interview to sharpen a plan or design.
 - **handoff**: write the conversation into a handoff document for a fresh session, and optionally start it in the background.
