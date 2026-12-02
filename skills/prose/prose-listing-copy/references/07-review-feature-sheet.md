@@ -5,8 +5,9 @@ A fresh agent reads the Feature Sheet cold, the way a buyer would, and lists pro
 1. Dispatch a subagent with the prompt below, filled in. Pass paths only, not this conversation.
 2. Write its return to `07-review-feature-sheet.md`.
 3. Walk the operator through it. They decide what to fix. Apply accepted fixes to `06-draft-feature-sheet.md`; offer another review if the fixes were substantial.
+4. Once the operator approves, write `final-feature-sheet.md`: the chosen headline under `## Headline` and the description under `## Description`, nothing else. This is the Feature Sheet from here on.
 
-**Done when** the operator has ruled on every problem, and approves `07-review-feature-sheet.md`.
+**Done when** the operator has ruled on every problem, approves `07-review-feature-sheet.md`, and `final-feature-sheet.md` is written.
 
 ## Prompt for the review agent
 

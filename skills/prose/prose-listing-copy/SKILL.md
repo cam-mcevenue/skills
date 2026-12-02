@@ -14,7 +14,9 @@ Everything about the business lives in `ai-docs/prose/`: the listings content ty
 
 ## Vocabulary
 
-**Feature Sheet**: the full written copy for a listing, with everything worth saying about the property. Every other piece for the listing is cut or adapted from it.
+**Campaign**: every written piece for one listing: the Feature Sheet, the MLS Remarks, and any social posts and ads. What to lead with and what to highlight are settled once, in the Brief, so every piece says the same thing about the property.
+
+**Feature Sheet**: the full written copy for a listing, with everything worth saying about the property. Every other piece in the Campaign is cut or adapted from it.
 
 **MLS Remarks**: the public remarks field on MLS: the Feature Sheet cut to the board's character limit, with shorthand allowed.
 
@@ -45,16 +47,18 @@ Everything about the business lives in `ai-docs/prose/`: the listings content ty
 | Brief | [04-brief.md](references/04-brief.md) |
 | Outline | [05-outline.md](references/05-outline.md) |
 | Draft the Feature Sheet | [06-draft-feature-sheet.md](references/06-draft-feature-sheet.md) |
-| Review the Feature Sheet | [07-review-feature-sheet.md](references/07-review-feature-sheet.md) |
+| Review the Feature Sheet | [07-review-feature-sheet.md](references/07-review-feature-sheet.md), then `final-feature-sheet.md` on approval |
 | Draft the MLS Remarks | [08-draft-mls-remarks.md](references/08-draft-mls-remarks.md) |
-| Review the MLS Remarks | [09-review-mls-remarks.md](references/09-review-mls-remarks.md) |
+| Review the MLS Remarks | [09-review-mls-remarks.md](references/09-review-mls-remarks.md), then `final-mls-remarks.md` on approval |
 
-Every file opens with frontmatter holding `status:`
+Every file except the two final files opens with frontmatter holding `status:`
 
 - `draft`: written, not yet approved. Every file starts here.
 - `approved`: the operator approved it. Set it only on their word.
 - `stale`: an earlier step was redone after this file was approved.
 - `skipped`: Research only, when the operator declines it.
+
+The final files hold only the approved copy, under the sections the steps name. Later steps read them, never the drafts.
 
 Until `06-draft-feature-sheet.md`, every file is terse bullets: one fact or decision per line, no prose, no filler. The operator skims these to agree before any prose exists.
 
@@ -69,13 +73,8 @@ When the step's file is approved, set `status: approved`, name the next step, an
 
 ## Finish
 
-When the operator says the listing is published:
-
-1. Write `final-feature-sheet.md` (the chosen headline, then the body) and `final-mls-remarks.md`, each with only the copy as published, and `published: <yyyy-mm-dd>` in its frontmatter.
-2. Link both files, with the address, from `examples/listings/INDEX.md` in the voice the listings `CONVENTIONS.md` names.
-
-A listing with both final files is done.
+When the operator says the listing is published, link both final files, with the address, from `examples/listings/INDEX.md` in the voice the listings `CONVENTIONS.md` names. A linked listing is done.
 
 ## Redo a step
 
-Before rewriting an approved file, tell the operator which later files the redo makes stale, by name. Once they confirm, set those files to `status: stale`. Rebuild each stale file from its old version: keep what still holds under the new earlier files, and ask about what changed.
+Before rewriting an approved file, tell the operator which later files the redo makes stale, by name. Once they confirm, set those files to `status: stale`. Rebuild each stale file from its old version: keep what still holds under the new earlier files, and ask about what changed. A stale review step rewrites its final file when it's approved again.

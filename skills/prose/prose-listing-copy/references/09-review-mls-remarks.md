@@ -1,16 +1,17 @@
 # Review the MLS Remarks
 
-A fresh agent checks the MLS Remarks against the approved Feature Sheet they were cut from, and lists problems in `09-review-mls-remarks.md`. It reports; it doesn't rewrite.
+A fresh agent checks the MLS Remarks against the final Feature Sheet they were cut from, and lists problems in `09-review-mls-remarks.md`. It reports; it doesn't rewrite.
 
 1. Dispatch a subagent with the prompt below, filled in. Pass paths only, not this conversation.
 2. Write its return to `09-review-mls-remarks.md`.
 3. Walk the operator through it. They decide what to fix. Apply accepted fixes to `08-draft-mls-remarks.md`.
+4. Once the operator approves, write `final-mls-remarks.md`: the remarks under `## Description`, nothing else.
 
-**Done when** the operator has ruled on every problem, and approves `09-review-mls-remarks.md`.
+**Done when** the operator has ruled on every problem, approves `09-review-mls-remarks.md`, and `final-mls-remarks.md` is written.
 
 ## Prompt for the review agent
 
-> Review the MLS Remarks in `<folder>/08-draft-mls-remarks.md`, cut from the approved Feature Sheet in `<folder>/06-draft-feature-sheet.md`. Read `<folder>/04-brief.md` for the Hook and Emphasis. Read the Vocabulary in [[prose-listing-copy]] for the terms below, and `ai-docs/prose/listings/`'s `STRUCTURE.md`, `CONVENTIONS.md` and `HARD-RULES.md` for the character limit, Conventions and Hard Rules. Read the Style named in `04-brief.md` and the voice the listings `CONVENTIONS.md` names, for their Avoid Lists.
+> Review the MLS Remarks in `<folder>/08-draft-mls-remarks.md`, cut from the final Feature Sheet in `<folder>/final-feature-sheet.md`. Read `<folder>/04-brief.md` for the Hook and Emphasis. Read the Vocabulary in [[prose-listing-copy]] for the terms below, and `ai-docs/prose/listings/`'s `STRUCTURE.md`, `CONVENTIONS.md` and `HARD-RULES.md` for the character limit, Conventions and Hard Rules. Read the Style named in `04-brief.md` and the voice the listings `CONVENTIONS.md` names, for their Avoid Lists.
 >
 > Run every one of these checks:
 >
