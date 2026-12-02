@@ -1,5 +1,5 @@
 interface:
   display_name: "AI Docs Setup"
-  short_description: "Scaffold ai-docs/ in a monorepo"
+  short_description: "Scaffold ai-docs/ at the repo root"
 policy:
   allow_implicit_invocation: false
