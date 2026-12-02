@@ -1,0 +1,5 @@
+interface:
+  display_name: "Listing Copy"
+  short_description: "Write a listing's Feature Sheet and MLS Remarks"
+policy:
+  allow_implicit_invocation: false

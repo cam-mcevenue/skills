@@ -1,0 +1,5 @@
+interface:
+  display_name: "Prose Mode"
+  short_description: "Write prose for people in the business's voices"
+policy:
+  allow_implicit_invocation: false

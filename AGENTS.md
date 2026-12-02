@@ -8,6 +8,7 @@ Cameron McEvenue's skills, installed into other projects with `npx skills add ca
   - `core`: any repo, code or not.
   - `engineering`: working on code.
   - `finance`: a business's finance docs and procedures, kept in `ai-docs/finance/`.
+  - `prose`: writing prose for people in a business's voices, kept in `ai-docs/prose/`.
   - `stack-<name>`: one language or framework, such as `stack-typescript`.
 - `scripts/check-skill-refs.sh` checks how skills name each other (see Modes and lookup). CI runs it; run it after editing skills.
 - `.agents/skills/` is the **upstream mirror**: original skills installed with `npx skills add <owner>/<repo>` and tracked in `skills-lock.json`. It records what each adapted skill started from and is never published.
@@ -20,7 +21,7 @@ Agents never load a skill on their own: every skill sets `disable-model-invocati
 - **`core-skills`** (in `core`) is the one place that says where skills live: the path rule, the read rule, what to do when a skill isn't installed, and triggers for the core skills that come up partway through other work.
 - **A mode** is a way of working, such as `mode-engineering`: it reads `core-skills`, then holds its **playbooks**, the main way work runs: step lists in its `playbooks/` folder, one per kind of task, that name skills in double brackets. Beside them sit the kickoff rule for agents it starts, and triggers only for skills no playbook or command reaches, such as the stack skills. A mode whose steps are specific to one business, such as `mode-finance`, follows **procedures** kept in that repo's `ai-docs/` instead, and documents the domain's fixed layout in a supporting file. Agents a mode starts read its `worker.md`. A category has at most one mode, with a `mode-<name>-help` beside it; `core` and `stack-*` have none.
 - **Triggers** read `<situation> → [[<name>]]`: one per branch, leading word first.
-- **The conditional read.** A core skill that names another opens with "If `../core-skills/SKILL.md` isn't already in this session, read it first." Engineering and stack skills skip it: they run only under their mode.
+- **The conditional read.** A core skill that names another opens with "If `../core-skills/SKILL.md` isn't already in this session, read it first." Skills outside `core` skip it: they run only under a mode.
 - **Reference skills** with no command of their own also set `user-invocable: false`.
 - **The operator.** Skills call the person running the agent the **operator**, as `core-skills` defines it, so **user** keeps its product meaning: the people who use what's built.
 
