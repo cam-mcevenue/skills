@@ -23,21 +23,21 @@ Then set up:
 
 Offer the operator the choice:
 
-- **Conversation**: one section per message, in `INTAKE.md`'s order. When photos are in `images/`, open each section with what you see in them, as Findings to confirm ("From the photos: galley kitchen, white cabinets, looks dated. Right?"). End each section with "Anything else here?"
-- **Questionnaire**: fill in the template of [[to-questionnaire]], with the operator (or whoever helps them) as recipient, `INTAKE.md`'s sections as its themes, and `01-intake.md` as the output path. Put `intake: questionnaire` in the frontmatter, open the document with a **Seen in photos** list for the operator to confirm, then stop: the operator fills it in at their own pace.
+- **Conversation**: one section per message, in `INTAKE.md`'s order. When photos are in `images/`, open each section with what you see in them, for the operator to confirm ("From the photos: galley kitchen, white cabinets, looks dated. Right?"). End each section with "Anything else here?"
+- **Questionnaire**: fill in the template of [[to-questionnaire]] with `INTAKE.md`'s sections as its themes, and write it to `01-intake-questionnaire.md`. Open it with a **Seen in photos** list for the operator to confirm. When the operator fills it in themselves, drop the From and To lines. Then stop: the operator fills it in at their own pace.
 
-When `01-intake.md` has `intake: questionnaire`: if its answers are filled in, turn them into Facts (step 4) and remove the marker; if not, tell the operator the questionnaire is still waiting, and stop.
+When `01-intake-questionnaire.md` exists and `01-intake.md` doesn't: if its answers are filled in, record them (step 4) and keep the questionnaire as it is, in the operator's own words; if not, tell the operator the questionnaire is still waiting, and stop.
 
 ## 3. Sections
 
-Ask the sections of `INTAKE.md` that apply to the property type and transaction, in its order. Open the Neighbourhood section with a choice: answer it, or leave it all for Research.
+Ask the sections of `INTAKE.md` that apply to the property type and transaction, in its order. The property is the operator's to describe; Research covers only the location, and the building for a condo. So open the Neighbourhood section, and a condo's Building section, with a choice: answer it, or leave it for Research. In a questionnaire, say a blank answer there means "look it up".
 
 ## 4. Record
 
-1. Sort what comes back by source:
-   - **Fact**: something the operator states as their own knowledge. Goes in `01-intake.md`.
-   - **Finding**: anything else: research the operator pasted from elsewhere, and everything you see in the photos (its source is the photo's filename). Goes in `02-research.md`, created with `status: draft`, for the Research step to confirm.
-2. Write `01-intake.md` under the same section headings: the key answers first, then one Fact per line.
-3. List the gaps: each section item with no Fact yet. Ask about them once more.
+1. Sort what comes back:
+   - **Fact**: anything the operator states or confirms, including what they confirm from the photos. Goes in `01-intake.md`.
+   - **Finding**: research about the location or building that the operator pasted from elsewhere, with its source. Goes in `02-research.md`, created with `status: draft`, for the Research step to confirm.
+2. Write `01-intake.md` under the same section headings, with `status: draft`: the key answers first, then one Fact per line.
+3. List the gaps: each property item with no Fact yet. Ask about them once more. Location and building items left blank go to Research.
 
-**Done when** every section item is a Fact, marked unknown by the operator, or deliberately skipped, and the operator approves `01-intake.md`.
+**Done when** every property item is a Fact, marked unknown by the operator, or deliberately skipped, and the operator approves `01-intake.md`.

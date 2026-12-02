@@ -20,7 +20,7 @@ Everything about the business lives in `ai-docs/prose/`: the listings content ty
 
 **Fact**: something true about the property, stated by the operator as their own knowledge, or a Finding they confirmed. Only Facts reach the copy; memory and guesswork never do.
 
-**Finding**: anything else that might be true: web research, research the operator pasted from elsewhere, what you see in a photo. It carries a source and a confidence, **High** (an official or primary source, or two independent ones) or **Low** (one secondary source, inferred, or possibly dated). A Finding becomes a Fact only when the operator confirms it.
+**Finding**: something that might be true about the location, a condo's building, or a red flag on public record at the address, from web research or research the operator pasted from elsewhere. Everything about the property itself comes from the operator. It carries a source and a confidence, **High** (an official or primary source, or two independent ones) or **Low** (one secondary source, inferred, or possibly dated). A Finding becomes a Fact only when the operator confirms it.
 
 **Selection**: every Fact marked **Candidate** (may appear in the copy), **Context** (informs claims, never appears), or **Omit**.
 
@@ -39,7 +39,7 @@ Everything about the business lives in `ai-docs/prose/`: the listings content ty
 
 | Step | Reference and file |
 |---|---|
-| Intake | [01-intake.md](references/01-intake.md), plus `images/` |
+| Intake | [01-intake.md](references/01-intake.md), plus `images/`, and `01-intake-questionnaire.md` when answered by questionnaire |
 | Research | [02-research.md](references/02-research.md) |
 | Selection | [03-selection.md](references/03-selection.md) |
 | Brief | [04-brief.md](references/04-brief.md) |

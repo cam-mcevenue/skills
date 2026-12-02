@@ -55,7 +55,7 @@ The sections Intake asks, in order. Ask those that apply to the property type an
 
 ## Neighbourhood
 
-The operator may answer these or leave them for Research. Their own knowledge is what a search can't find ("everyone goes to the bakery on the corner").
+The operator may answer these or leave them for Research, which covers only the location and a condo's building. Their own knowledge is what a search can't find ("everyone goes to the bakery on the corner").
 
 1. **Transit**: rail and stations, buses, highways, commute time downtown
 2. **Daily needs**: groceries, pharmacy, everyday errands
