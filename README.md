@@ -1,6 +1,6 @@
 # Skills
 
-Cameron McEvenue's agent skills, grouped by category, for installing into any project with a skill-aware coding agent. They're built around one workflow: GitHub Issues as the tracker, and agent docs in an `ai-docs/` folder in each monorepo.
+Cameron McEvenue's agent skills, grouped by category, for installing into any project with a skill-aware coding agent. They're built around one workflow: GitHub Issues as the code's tracker, agent docs in an `ai-docs/` folder for the repo and its code, and work outside the code in areas under `work/`.
 
 ## Installation
 
@@ -32,7 +32,7 @@ A **mode** is a way of working, started with a command at the top of a session: 
 
 - **Start a mode first**, unless the work is general and uses only core skills: those also run on their own, by typing their command.
 - **Engineering and stack skills run only under `/mode-engineering`.** Stacks have no mode of their own. When the agent wants a stack skill that isn't installed, it says so once and asks whether to install it or carry on.
-- **Drop files in `work/_inbox/`** and tell the agent what they are: it proposes where each belongs and moves it. What agents produce lives in `work/<domain>/`; `ai-docs/` holds only what they know.
+- **Work outside the code lives in areas,** one per folder under `work/`: what agents know about it in `_ai-docs/`, what they produce beside it, and temporary files in `_scratchpad/`. Drop files in an area's `_inbox/` and tell the agent what they are: it proposes where each belongs and moves it.
 - **One mode per session.** To switch, or when a session fills up, `/handoff` to a fresh one. Handing off replaces compaction.
 - **Not sure what comes next?** `/mode-engineering-help` maps the flows and skills.
 
@@ -48,8 +48,8 @@ For any repo, code or not.
 
 - **ai-docs-setup**: scaffold `ai-docs/` (router, glossary, ADR folder, issue tracker context) and the repo's GitHub labels.
 - **area-create**: add an area in `work/<area>/`: its `_ai-docs/` router and glossary, its inbox and scratchpad.
-- **core-skills** _(reference)_: where skills live and when to read the core ones.
-- **domain-modeling**: build and sharpen the domain model in `ai-docs/`: glossaries, ADRs, routers.
+- **core-skills** _(reference)_: where skills live, the code and area branches, and when to read the core ones.
+- **domain-modeling**: build and sharpen the domain model: glossaries, ADRs, routers.
 - **grill-me**: a relentless interview to sharpen a plan or design.
 - **handoff**: write the conversation into a handoff document for a fresh session, and optionally start it in the background.
 - **principle-attack-the-premise** _(reference)_: after two failed fixes that share one premise, test the premise.
@@ -111,14 +111,14 @@ For working on code.
 
 ### Finance
 
-For a business's finance docs and procedures. Everything about the business lives in the repo's `ai-docs/finance/`; these hold only the ways of working.
+For a business's finance docs and procedures. Everything about the business lives in the area `work/finance/`; these hold only the ways of working.
 
 - **ledger-entry**: write a check or journal entry to enter manually in QBO.
 - **mode-finance**: work on the finance docs for the session, following the business's own procedures.
 
 ### Prose
 
-For writing prose people read, in a business's own voices. Everything about the business's writing (voices, content types, their rules, Styles and examples) lives in the repo's `ai-docs/prose/`; these hold only the ways of working.
+For writing prose people read, in a business's own voices. Everything about the business's writing (voices, content types, their rules, Styles and examples) lives in the area `work/prose/`; these hold only the ways of working.
 
 - **mode-prose**: write prose for the session, with the prose skills in reach.
 - **prose-listing-copy**: write a listing's Feature Sheet and MLS Remarks, one approved step at a time.
