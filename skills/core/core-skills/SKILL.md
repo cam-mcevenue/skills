@@ -15,7 +15,7 @@ A skill missing from disk isn't installed. In the main session, tell the operato
 
 ## Branches
 
-Find the branch your work is in, then read its file in this skill's folder. Its docs override a skill where the two conflict, and its principles add to the ones below.
+Find the branch your work is in, then read its file in this skill's folder. Each names its **docs folder**, where what agents know about that work lives; those docs override a skill where the two conflict. A branch's principles add to the ones below.
 
 - **The repo and its code** → `CODE.md`
 - **An area**: a mode that works in one, or anything under `work/` → `AREAS.md`

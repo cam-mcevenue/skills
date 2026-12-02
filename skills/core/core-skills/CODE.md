@@ -1,6 +1,6 @@
 # The repo and its code
 
-`ai-docs/` at the repo root holds what agents know about the repo and its code. Start at `ai-docs/ROUTER.md`.
+`ai-docs/` at the repo root holds what agents know about the repo and its code. Start at `ai-docs/ROUTER.md`. `/ai-docs-setup` creates it.
 
 ## Principles
 
