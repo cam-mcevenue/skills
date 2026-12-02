@@ -12,7 +12,7 @@ Everything about the business (its entities, accounts, advisors, decisions and p
 
 ## Rules
 
-- Starting any agent → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. Name in bold the skills the task needs.
+- Starting any agent → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. Name the skills the task needs in double brackets, like [[tdd]].
 - Reading or writing under `ai-docs/finance/` → read `DOMAIN-LAYOUT.md` in this skill's folder.
 - Documents to process arrive in `_input/` at the repo root; artifacts for the operator go to `_output/`. Both are gitignored working folders, never docs.
 

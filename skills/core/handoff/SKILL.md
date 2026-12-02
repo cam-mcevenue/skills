@@ -11,7 +11,7 @@ Write a handoff document summarising the current conversation so a fresh agent c
 
 Open the document with the skills the next agent should read:
 
-- If a `mode-*` skill was loaded this session, the first line is `Read <path> before anything else.`, with `<path>` the absolute path of that mode's `SKILL.md`. Then name the suggested skills in bold: the mode tells the next agent where they live.
+- If a `mode-*` skill was loaded this session, the first line is `Read <path> before anything else.`, with `<path>` the absolute path of that mode's `SKILL.md`. Then name the suggested skills in double brackets, like [[tdd]]: the mode tells the next agent where they live.
 - Otherwise, list the absolute path of each suggested skill's `SKILL.md` for the next agent to read.
 
 Do not duplicate content already captured in other artifacts (specs, plans, ADRs, issues, commits, diffs). Reference them by path or URL instead.
