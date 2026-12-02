@@ -24,6 +24,10 @@ Agents never load a skill on their own: every skill sets `disable-model-invocati
 - **Reference skills** with no command of their own also set `user-invocable: false`.
 - **The operator.** Skills call the person running the agent the **operator**, as `core-skills` defines it, so **user** keeps its product meaning: the people who use what's built.
 
+## Pull requests
+
+When a push to GitHub fails for lack of access, don't retry it: tell the operator to push the branch, and write the PR to `tmp/pr-<branch>.md` (`/` in the branch name becomes `-`). Its first line is `# <title>`, the body follows. `tmp/` is gitignored.
+
 ## Install picker
 
 The CLI finds skills only through `.claude-plugin/marketplace.json`; each group there is a heading in the install picker. Edit it by hand:
