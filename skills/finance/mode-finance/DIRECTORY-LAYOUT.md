@@ -1,28 +1,29 @@
-# Finance domain layout
+# Finance directory layout
 
-The fixed layout of `ai-docs/finance/`, what agents know about the business, and `work/finance/`, the work done on it. This file is the map for every folder below, so they carry no `ROUTER.md` of their own; the domain's top `ROUTER.md` links its root files and points here.
+The fixed layout of `work/finance/`: its `_ai-docs/`, what agents know about the business, and the work folders beside it. This file is the map for every folder below, so they carry no `ROUTER.md` of their own; `_ai-docs/ROUTER.md` links its root files and points here.
 
 ```text
-ai-docs/finance/
-├── ROUTER.md
-├── GLOSSARY.md
-├── _adrs/
-├── governance/
-│   ├── resolutions/
-│   ├── <ENTITY>_articles.md
-│   └── <ENTITY>_bylaws.md
-├── ledger/
-│   └── <ENTITY>_COA.md
-├── procedures/
-│   └── [ENTITY_]<slug>/
-│       └── PROCEDURE.md
-├── records/
-│   ├── active/
-│   └── archive/
-└── resources/
-
 work/finance/
-├── ledger/
+├── _ai-docs/
+│   ├── ROUTER.md
+│   ├── GLOSSARY.md
+│   ├── _adrs/
+│   ├── governance/
+│   │   ├── resolutions/
+│   │   ├── <ENTITY>_articles.md
+│   │   └── <ENTITY>_bylaws.md
+│   ├── chart-of-accounts/
+│   │   └── <ENTITY>_COA.md
+│   ├── procedures/
+│   │   └── [ENTITY_]<slug>/
+│   │       └── PROCEDURE.md
+│   ├── records/
+│   │   ├── active/
+│   │   └── archive/
+│   └── resources/
+├── _inbox/
+├── _scratchpad/
+├── ledger-exports/
 │   ├── current/        # gitignored
 │   └── snapshots/      # gitignored
 ├── output/             # gitignored
@@ -31,31 +32,31 @@ work/finance/
     └── done/
 ```
 
-Add `work/finance/ledger/` and `work/finance/output/` to `.gitignore` if they're missing. Tasks are tracked.
+Add `work/finance/ledger-exports/` and `work/finance/output/` to `.gitignore` if they're missing. Tasks are tracked.
 
 ## Naming
 
 `<ENTITY>` is one of the entities the glossary defines. `[ENTITY_]` marks an optional prefix: with it, the file belongs to that entity; without it, the file is shared by every entity, or belongs to none. Dates are `yyyy-mm-dd`, so names sort.
 
-In `ai-docs/finance/`:
+In `_ai-docs/`:
 
 | Folder | Name | Holds |
 |---|---|---|
 | `_adrs/` | `<yyyy-mm-dd>_[ENTITY_]<slug>.md`, dated when decided | decisions and their reasons ([Decisions](#decisions)) |
 | `governance/` | `<ENTITY>_articles.md`, `<ENTITY>_bylaws.md` | summaries of each entity's articles and by-laws ([Governance](#governance)) |
 | `governance/resolutions/` | `<ENTITY>_<yyyy-mm-dd>.md` | every resolution one entity passed that day, in one file ([Resolutions](#resolutions)) |
-| `ledger/` | `<ENTITY>_COA.md` | each entity's chart of accounts ([The ledger](#the-ledger)) |
+| `chart-of-accounts/` | `<ENTITY>_COA.md` | each entity's chart of accounts ([The ledger](#the-ledger)) |
 | `procedures/` | `[ENTITY_]<slug>/PROCEDURE.md` | repeatable tasks for this business, one folder each ([Procedures](#procedures)) |
 | `records/active/` | `<yyyy-mm-dd>_[ENTITY_]<slug>.md`, dated when it happened | transactions and events that bear on current work ([Records](#records)) |
 | `records/archive/` | as `active/` | records no longer relevant |
 | `resources/` | `[ENTITY_]<slug>.md`, led by `<yyyy-mm-dd>_` when dated, such as an advisor memo | reference reading: tax rules, advisor details, broker quirks ([Resources](#resources)) |
 
-In `work/finance/`:
+In the work folders:
 
 | Folder | Name | Holds |
 |---|---|---|
-| `ledger/current/` | `<ENTITY>_balance_sheet.csv`, `<ENTITY>_profit_loss.csv` | the latest QBO exports, as exported |
-| `ledger/snapshots/` | `<ENTITY>_<report>_<yyyy-mm-dd>.csv` | temporary dated copies of those exports |
+| `ledger-exports/current/` | `<ENTITY>_balance_sheet.csv`, `<ENTITY>_profit_loss.csv` | the latest QBO exports, as exported |
+| `ledger-exports/snapshots/` | `<ENTITY>_<report>_<yyyy-mm-dd>.csv` | temporary dated copies of those exports |
 | `output/` | `<yyyy-mm-dd>_[ENTITY_]<slug>.<ext>` | artifacts for the operator: reports, entries to key in, letters |
 | `tasks/todo/`, `tasks/done/` | `<nnnnnn>_<slug>.md` | open and finished work items ([Tasks](#tasks)) |
 
@@ -162,8 +163,8 @@ description: <one sentence stating the decision>
 
 ## The ledger
 
-- **QBO is the authoritative ledger**; the files here are copies.
-- **A stale export.** Before relying on a report in `work/finance/ledger/current/`, check its `to_date` reaches the date the task needs. Missing or short, ask the operator to export it again.
+- **QBO is the authoritative ledger**; the reports in `ledger-exports/` are copies.
+- **A stale export.** Before relying on a report in `work/finance/ledger-exports/current/`, check its `to_date` reaches the date the task needs. Missing or short, ask the operator to export it again.
 - **The chart of accounts** marks the entity's general journal clearing account in its Description: the account a check is written against.
 
 ## Procedures
@@ -181,7 +182,7 @@ A procedure is a folder, `procedures/[ENTITY_]<slug>/`, shaped like a skill: `PR
 **Reply:** <what the final report must contain.>
 ```
 
-Reference sections may follow the steps. Documents a procedure processes come from `work/_inbox/`, and what it produces for the operator goes to `work/finance/output/`. Business facts stay in the docs a procedure names, not in the procedure: account numbers in the chart of accounts, terms in the glossary, outside parties in `resources/`.
+Reference sections may follow the steps. Documents a procedure processes come from `work/finance/_inbox/`, and what it produces for the operator goes to `work/finance/output/`. Business facts stay in the docs a procedure names, not in the procedure: account numbers in the chart of accounts, terms in the glossary, outside parties in `resources/`.
 
 ## Resources
 

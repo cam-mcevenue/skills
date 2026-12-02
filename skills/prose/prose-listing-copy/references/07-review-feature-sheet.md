@@ -11,7 +11,7 @@ A fresh agent reads the Feature Sheet cold, the way a buyer would, and lists pro
 
 ## Prompt for the review agent
 
-> Review the Feature Sheet in `<folder>/06-draft-feature-sheet.md`. Read `<folder>/01-intake.md` through `05-outline.md` for what's true and what was agreed. Read the Vocabulary in [[prose-listing-copy]] for the terms below. Read `ai-docs/prose/ROUTER.md`, `ai-docs/prose/GLOSSARY.md`, every file `ai-docs/prose/listings/ROUTER.md` lists, the Style named in `04-brief.md`, and the voice the listings `CONVENTIONS.md` names.
+> Review the Feature Sheet in `<folder>/06-draft-feature-sheet.md`. Read `<folder>/01-intake.md` through `05-outline.md` for what's true and what was agreed. Read the Vocabulary in [[prose-listing-copy]] for the terms below. Read `work/prose/_ai-docs/ROUTER.md`, `work/prose/_ai-docs/GLOSSARY.md`, every file `work/prose/_ai-docs/listings/ROUTER.md` lists, the Style named in `04-brief.md`, and the voice the listings `CONVENTIONS.md` names.
 >
 > Run every one of these checks:
 >

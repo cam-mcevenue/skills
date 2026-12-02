@@ -11,7 +11,7 @@ A fresh agent checks the MLS Remarks against the final Feature Sheet they were c
 
 ## Prompt for the review agent
 
-> Review the MLS Remarks in `<folder>/08-draft-mls-remarks.md`, cut from the final Feature Sheet in `<folder>/final-feature-sheet.md`. Read `<folder>/04-brief.md` for the Hook and Emphasis. Read the Vocabulary in [[prose-listing-copy]] for the terms below, and `ai-docs/prose/listings/`'s `STRUCTURE.md`, `CONVENTIONS.md` and `HARD-RULES.md` for the character limit, Conventions and Hard Rules. Read the Style named in `04-brief.md` and the voice the listings `CONVENTIONS.md` names, for their Avoid Lists.
+> Review the MLS Remarks in `<folder>/08-draft-mls-remarks.md`, cut from the final Feature Sheet in `<folder>/final-feature-sheet.md`. Read `<folder>/04-brief.md` for the Hook and Emphasis. Read the Vocabulary in [[prose-listing-copy]] for the terms below, and `work/prose/_ai-docs/listings/`'s `STRUCTURE.md`, `CONVENTIONS.md` and `HARD-RULES.md` for the character limit, Conventions and Hard Rules. Read the Style named in `04-brief.md` and the voice the listings `CONVENTIONS.md` names, for their Avoid Lists.
 >
 > Run every one of these checks:
 >
