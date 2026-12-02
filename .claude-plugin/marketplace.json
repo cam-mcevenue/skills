@@ -82,6 +82,15 @@
       ]
     },
     {
+      "name": "prose",
+      "source": "./",
+      "skills": [
+        "./skills/prose/mode-prose",
+        "./skills/prose/prose-listing-copy",
+        "./skills/prose/prose-voice"
+      ]
+    },
+    {
       "name": "stack-typescript",
       "source": "./",
       "skills": [

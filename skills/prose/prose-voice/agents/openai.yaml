@@ -1,0 +1,5 @@
+interface:
+  display_name: "Prose Voice"
+  short_description: "Create, calibrate or write in a voice"
+policy:
+  allow_implicit_invocation: false
