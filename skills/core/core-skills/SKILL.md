@@ -9,7 +9,7 @@ user-invocable: false
 
 The **operator** is the person running this session: they decide, approve and answer questions.
 
-Anything in the repo's root `ai-docs/` overrides a skill where the two conflict.
+When the repo has `ai-docs/`, start at `ai-docs/ROUTER.md`. Anything in `ai-docs/` overrides a skill where the two conflict.
 
 Bundled skills named in double brackets, like [[tdd]], are files: read `../<name>/SKILL.md` from this file's folder with the file-read tool. A skill of the same name in the skill listing is a different copy. When a trigger or step names a skill, here or in another skill, read it in full before acting, then work by it.
 

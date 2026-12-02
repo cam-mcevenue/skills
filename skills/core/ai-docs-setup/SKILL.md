@@ -1,6 +1,6 @@
 ---
 name: ai-docs-setup
-description: "Scaffold ai-docs/ in a monorepo: root router, glossary, ADR folder, and the pointer agents follow to find them."
+description: "Scaffold ai-docs/ in a monorepo: root router, glossary, ADR folder and issue tracker context, and the repo's GitHub labels."
 disable-model-invocation: true
 ---
 
@@ -26,15 +26,19 @@ This skill creates only the root, and the repo's GitHub labels: domains come lat
 Read what exists; assume nothing:
 
 - `ai-docs/` and each root entry above.
-- `AGENTS.md` and `CLAUDE.md` at the repo root, and whether either imports the other (a line like `@AGENTS.md`).
 - A **legacy glossary**: `GLOSSARY.md` at the repo root, from before `ai-docs/`.
 - The **target repo**: `gh repo view --json nameWithOwner,isFork`. If it fails, stop and tell the operator what's missing (a GitHub remote, or `gh` access).
 
 ## 2. Present and confirm
 
-Show the operator what exists, what this skill will create, the drafts from step 3, and the target repo. When `isFork` is true, say so: `gh` can target the upstream parent, so the operator confirms which repo issues go to. If a legacy glossary exists, propose merging its terms into `ai-docs/GLOSSARY.md` under the seeded ones and deleting the root file; the operator decides.
+Show the operator what exists, what this skill will create, the drafts from step 3, and the target repo. When `isFork` is true, say so: `gh` can target the upstream parent, so the operator confirms which repo issues go to.
 
-Done when the operator has approved the drafts and the target repo and, if there is one, decided on the legacy glossary.
+Show every change outside `ai-docs/` too, each for its own approval:
+
+- **The GitHub labels**: each label from the [[use-issue-tracker]] table that doesn't exist yet on the target repo, with its description.
+- **A legacy glossary**, if one exists: propose merging its terms into `ai-docs/GLOSSARY.md` under the seeded ones and deleting the root file. The operator decides.
+
+Done when the operator has approved the drafts, the target repo and the labels, and decided on the legacy glossary, if there is one.
 
 ## 3. Write
 
@@ -114,25 +118,9 @@ None yet: `/domain-create` adds them.
 ## Notes
 ```
 
-**The GitHub labels**: read [[use-issue-tracker]], and create each label in its table with its meaning as the description: `gh label create <name> --description "<meaning>"`. A label that already exists stays as it is.
+**The GitHub labels** the operator approved, each with its meaning as the description: `gh label create <name> --description "<meaning>"`. A label that already exists stays as it is.
 
-**The agent docs section**, in the instructions file agents load: the pointer to `ai-docs/`.
-
-```md
-## Agent docs
-
-Agent docs live in `ai-docs/`. Start every session at [ai-docs/ROUTER.md](./ai-docs/ROUTER.md).
-```
-
-Pick the file for this section:
-
-- If one of `CLAUDE.md` / `AGENTS.md` imports the other, edit the imported one.
-- Else if `CLAUDE.md` exists, edit it; else if `AGENTS.md` exists, edit it.
-- If neither exists, ask the operator which to create.
-
-An existing `## Agent docs` section is updated in place. A `## Skills` section left by an earlier setup is removed. The rest of the file stays as the operator wrote it.
-
-Then carry out the legacy decisions from step 2.
+Then carry out the operator's decision on a legacy glossary, and nothing else outside `ai-docs/`.
 
 ## 4. Done
 
