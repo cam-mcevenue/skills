@@ -1,13 +1,10 @@
 # Prose directory layout
 
-The fixed layout of `work/prose/`: its `_ai-docs/`, what agents know about the business's writing, and the work folders beside it, plus the terms its files are written in. `voices/` and each content type keep their own router: voices come and go, and a skill for a content type may add files.
+The fixed layout of `work/prose/`: its `_ai-docs/`, what agents know about the business's writing, and the work folders beside it, plus the terms its files are written in. `voices/` and each content type keep their own router: voices come and go, and a skill for a content type may add files. The folders every area has are in [[areas]], and every docs folder's own files in [[domain-modeling]]; the tree shows only what prose adds.
 
 ```text
 work/prose/
 ├── _ai-docs/
-│   ├── ROUTER.md
-│   ├── GLOSSARY.md
-│   ├── _adrs/
 │   ├── voices/
 │   │   ├── ROUTER.md
 │   │   └── <voice>/            # see [[prose-voice]]
@@ -18,11 +15,11 @@ work/prose/
 │       ├── HARD-RULES.md
 │       ├── styles/
 │       └── examples/
-├── _inbox/
-├── _tmp/
 └── <content-type>/
     └── <slug>/                 # one piece's working files and finals
 ```
+
+A piece's drafts and finals stay in its folder, even once approved: later steps read them, and its finals become examples for its voice. `_outbox/` holds only what leaves the workflow, such as a questionnaire for a seller or a file to send a client.
 
 ## Terms
 

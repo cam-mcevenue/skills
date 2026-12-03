@@ -1,13 +1,10 @@
 # Finance directory layout
 
-The fixed layout of `work/finance/`: its `_ai-docs/`, what agents know about the business, and the work folders beside it. This file is the map for every folder below, so they carry no `ROUTER.md` of their own; `_ai-docs/ROUTER.md` links its root files and points here.
+The fixed layout of `work/finance/`: its `_ai-docs/`, what agents know about the business, and the work folders beside it. This file is the map for every folder below, so they carry no `ROUTER.md` of their own; `_ai-docs/ROUTER.md` links its root files and points here. The folders every area has are in [[areas]], and every docs folder's own files in [[domain-modeling]]; the tree shows only what finance adds.
 
 ```text
 work/finance/
 ├── _ai-docs/
-│   ├── ROUTER.md
-│   ├── GLOSSARY.md
-│   ├── _adrs/
 │   ├── governance/
 │   │   ├── resolutions/
 │   │   ├── <ENTITY>_articles.md
@@ -21,18 +18,15 @@ work/finance/
 │   │   ├── active/
 │   │   └── archive/
 │   └── resources/
-├── _inbox/
-├── _tmp/
 ├── ledger-exports/
-│   ├── current/        # gitignored
-│   └── snapshots/      # gitignored
-├── output/             # gitignored
+│   ├── current/
+│   └── snapshots/      # contents gitignored
 └── tasks/
     ├── todo/
     └── done/
 ```
 
-Add `work/finance/ledger-exports/` and `work/finance/output/` to `.gitignore` if they're missing. Tasks are tracked.
+Both export folders are tracked through a `.gitkeep`, and the CSVs in them stay out of git through the repo's `*.csv` rule. Add `work/finance/ledger-exports/snapshots/*` and `!work/finance/ledger-exports/snapshots/.gitkeep` to `.gitignore` if they're missing. Tasks are tracked.
 
 ## Naming
 
@@ -57,7 +51,7 @@ In the work folders:
 |---|---|---|
 | `ledger-exports/current/` | `<ENTITY>_balance_sheet.csv`, `<ENTITY>_profit_loss.csv` | the latest QBO exports, as exported |
 | `ledger-exports/snapshots/` | `<ENTITY>_<report>_<yyyy-mm-dd>.csv` | temporary dated copies of those exports |
-| `output/` | `<yyyy-mm-dd>_[ENTITY_]<slug>.<ext>` | artifacts for the operator: reports, entries to key in, letters |
+| `_outbox/` | `<yyyy-mm-dd>_[ENTITY_]<slug>.<ext>` | finished artifacts for the operator: reports, entries to key in, letters |
 | `tasks/todo/`, `tasks/done/` | `<nnnnnn>_<slug>.md` | open and finished work items ([Tasks](#tasks)) |
 
 ## The glossary
@@ -182,7 +176,7 @@ A procedure is a folder, `procedures/[ENTITY_]<slug>/`, shaped like a skill: `PR
 **Reply:** <what the final report must contain.>
 ```
 
-Reference sections may follow the steps. Documents a procedure processes come from `work/finance/_inbox/`, and what it produces for the operator goes to `work/finance/output/`. Business facts stay in the docs a procedure names, not in the procedure: account numbers in the chart of accounts, terms in the glossary, outside parties in `resources/`.
+Reference sections may follow the steps. Documents a procedure processes come from `work/finance/_inbox/`, and what it produces for the operator goes to `work/finance/_outbox/`. Business facts stay in the docs a procedure names, not in the procedure: account numbers in the chart of accounts, terms in the glossary, outside parties in `resources/`.
 
 ## Resources
 

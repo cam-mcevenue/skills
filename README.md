@@ -32,7 +32,7 @@ A **mode** is a way of working, started with a command at the top of a session: 
 
 - **Always start a mode first.** Every skill runs under one: a skill typed on its own can't find the skills it names.
 - **Engineering and stack skills run only under `/mode-engineering`.** Stacks have no mode of their own. When the agent wants a stack skill that isn't installed, it says so once and asks whether to install it or carry on.
-- **Work outside the code lives in areas,** one per folder under `work/`: what agents know about it in `_ai-docs/`, what they produce beside it, and temporary files in `_tmp/`. Drop files in an area's `_inbox/` and tell the agent what they are: it proposes where each belongs and moves it.
+- **Work outside the code lives in areas,** one per folder under `work/`: what agents know about it in `_ai-docs/`, what they produce beside it, temporary files in `_tmp/`, and finished files for you to act on in `_outbox/`. Drop files in an area's `_inbox/` and tell the agent what they are: it proposes where each belongs and moves it.
 - **One mode per session.** To switch, or when a session fills up, `/handoff` to a fresh one. Handing off replaces compaction.
 - **Not sure what comes next?** `/mode-engineering-help` maps the flows and skills.
 
@@ -46,7 +46,7 @@ Skills marked _(reference)_ have no command: modes and other skills read them.
 
 For any repo, code or not.
 
-- **area-create**: add an area in `work/<area>/`: its `_ai-docs/` router and glossary, its inbox and temp folder.
+- **area-create**: add an area in `work/<area>/`: its `_ai-docs/` router and glossary, its inbox, outbox and temp folder.
 - **areas** _(reference)_: what an area is, and how `work/` and each area are laid out.
 - **domain-modeling**: build and sharpen the domain model: glossaries, ADRs, routers.
 - **grill-me**: a relentless interview to sharpen a plan or design.

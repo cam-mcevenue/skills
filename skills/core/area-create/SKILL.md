@@ -1,6 +1,6 @@
 ---
 name: area-create
-description: "Scaffold a new area in work/<area>/: its _ai-docs/ router and glossary, its _inbox/ and _tmp/, and its line in work/ROUTER.md."
+description: "Scaffold a new area in work/<area>/: its _ai-docs/ router and glossary, its _inbox/, _outbox/ and _tmp/, and its line in work/ROUTER.md."
 disable-model-invocation: true
 ---
 
@@ -35,13 +35,15 @@ Show the operator the drafts from step 3, and every change outside the area fold
 ## Language
 ```
 
-**`work/<name>/_inbox/.gitkeep`** and **`work/<name>/_tmp/.gitkeep`**, empty, so both folders exist in every clone.
+**`work/<name>/_inbox/.gitkeep`**, **`work/<name>/_outbox/.gitkeep`** and **`work/<name>/_tmp/.gitkeep`**, empty, so all three folders exist in every clone.
 
 **`.gitignore`**: add whichever of these lines are missing, so everything else in those folders stays out of git:
 
 ```text
 work/*/_inbox/*
 !work/*/_inbox/.gitkeep
+work/*/_outbox/*
+!work/*/_outbox/.gitkeep
 work/*/_tmp/*
 !work/*/_tmp/.gitkeep
 ```

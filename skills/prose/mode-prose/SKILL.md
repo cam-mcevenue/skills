@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Read `../mode-base/SKILL.md` from this skill's folder first, unless it's already in this session. It says where skills live.
 
-Your area is `work/prose/`, its `_ai-docs/` is your docs folder and its `_tmp/` your temp folder. Everything about the business's writing (its voices, its content types and their rules, Styles and examples) lives there; each piece's working files and finals in the work folders beside it. This mode holds only the ways of working.
+Your area is `work/prose/`. Everything about the business's writing (its voices, its content types and their rules, Styles and examples) lives in its `_ai-docs/`; each piece's working files and finals in the work folders beside it. This mode holds only the ways of working.
 
 ## Rules
 
