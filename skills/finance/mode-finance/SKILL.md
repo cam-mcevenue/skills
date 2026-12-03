@@ -6,21 +6,15 @@ disable-model-invocation: true
 
 # Finance mode
 
-If `../core-skills/SKILL.md` isn't already in this session, read it first. It says where skills live.
+Read `../mode-base/SKILL.md` from this skill's folder first, unless it's already in this session. It says where skills live.
 
-Your area is `work/finance/`. Everything about the business (its entities, accounts, advisors, decisions and procedures) lives in its `_ai-docs/`; its ledger exports, tasks and outputs in the work folders beside it. This mode holds only the ways of working.
+Your area is `work/finance/`, its `_ai-docs/` is your docs folder and its `_tmp/` your temp folder. Everything about the business (its entities, accounts, advisors, decisions and procedures) lives there; its ledger exports, tasks and outputs in the work folders beside it. This mode holds only the ways of working.
 
 ## Rules
 
 - Starting any agent → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. Name the skills the task needs in double brackets, like [[tdd]].
-- Reading or writing under `work/finance/` → read `DIRECTORY-LAYOUT.md` in this skill's folder.
+- Reading or writing under `work/finance/` → [[areas]], then `DIRECTORY-LAYOUT.md` in this skill's folder.
 - Documents to process arrive in `work/finance/_inbox/`; artifacts for the operator go to `work/finance/output/`.
-
-## Principles
-
-These add to the principles in [[core-skills]], under its rules.
-
-- **Explain the Number.** Before you measure, and before you trust, report or act on a number you measured.
 
 ## Procedures
 

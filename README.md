@@ -24,15 +24,15 @@ npx skills@latest update
 
 `update` refreshes installed skills only; re-run `add` to pick up skills added here later.
 
-Then, in each repo, run `/ai-docs-setup` once to scaffold `ai-docs/` and the GitHub labels, and add areas with `/area-create`.
+Nothing to run per repo: `/mode-engineering` creates `ai-docs/` the first time it needs it, and the issue tracker sets itself up (its context file and GitHub labels) the first time an agent files an issue. Add areas with `/area-create`.
 
 ## Modes
 
 A **mode** is a way of working, started with a command at the top of a session: `/mode-engineering` for work on code, `/mode-finance` for a business's finance docs, `/mode-prose` for writing in a business's voices. Work runs through its **playbooks**: you describe the task, and the mode matches it to a list of steps it works through on its own, reading each skill as it needs it. In engineering they are **Spec a feature**, **Build a feature** and **Fix a bug**; in prose, **Set up prose** and **Write a piece**. To take full control of a session instead, type a skill's command yourself.
 
-- **Start a mode first**, unless the work is general and uses only core skills: those also run on their own, by typing their command.
+- **Always start a mode first.** Every skill runs under one: a skill typed on its own can't find the skills it names.
 - **Engineering and stack skills run only under `/mode-engineering`.** Stacks have no mode of their own. When the agent wants a stack skill that isn't installed, it says so once and asks whether to install it or carry on.
-- **Work outside the code lives in areas,** one per folder under `work/`: what agents know about it in `_ai-docs/`, what they produce beside it, and temporary files in `_scratchpad/`. Drop files in an area's `_inbox/` and tell the agent what they are: it proposes where each belongs and moves it.
+- **Work outside the code lives in areas,** one per folder under `work/`: what agents know about it in `_ai-docs/`, what they produce beside it, and temporary files in `_tmp/`. Drop files in an area's `_inbox/` and tell the agent what they are: it proposes where each belongs and moves it.
 - **One mode per session.** To switch, or when a session fills up, `/handoff` to a fresh one. Handing off replaces compaction.
 - **Not sure what comes next?** `/mode-engineering-help` maps the flows and skills.
 
@@ -46,21 +46,17 @@ Skills marked _(reference)_ have no command: modes and other skills read them.
 
 For any repo, code or not.
 
-- **ai-docs-setup**: scaffold `ai-docs/` (router, glossary, ADR folder, issue tracker context) and the repo's GitHub labels.
-- **area-create**: add an area in `work/<area>/`: its `_ai-docs/` router and glossary, its inbox and scratchpad.
-- **core-skills** _(reference)_: where skills live, the code and area branches, and when to read the core ones.
+- **area-create**: add an area in `work/<area>/`: its `_ai-docs/` router and glossary, its inbox and temp folder.
+- **areas** _(reference)_: what an area is, and how `work/` and each area are laid out.
 - **domain-modeling**: build and sharpen the domain model: glossaries, ADRs, routers.
 - **grill-me**: a relentless interview to sharpen a plan or design.
 - **handoff**: write the conversation into a handoff document for a fresh session, and optionally start it in the background.
-- **principle-attack-the-premise** _(reference)_: after two failed fixes that share one premise, test the premise.
-- **principle-build-the-lever** _(reference)_: build the script or check that does the work or proves it.
+- **learn**: learn a new skill or concept over several sessions, in a workspace of lessons.
+- **mode-base** _(reference)_: what every mode reads first: the operator, where skills and docs live, and the shared triggers and principles.
 - **principle-encode-lessons-in-structure** _(reference)_: turn a repeated instruction into a lint, check or script.
-- **principle-explain-the-number** _(reference)_: explain what limits a measured number before trusting it.
 - **principle-guard-the-context-window** _(reference)_: route bulk to subagents and keep summaries in the main thread.
 - **principle-prove-it-works** _(reference)_: verify against the real artifact before declaring done.
-- **principle-sequence-verifiable-units** _(reference)_: break multi-step work into units that each end in a check.
 - **research**: investigate a question against primary sources and write up the findings.
-- **learn**: learn a new skill or concept over several sessions, in a workspace of lessons.
 - **to-questionnaire**: turn a decision you can't fully answer into a questionnaire for someone else.
 - **unslop**: cut AI tells from any writing.
 - **wait-what**: re-pitch a message that didn't land.
@@ -81,10 +77,13 @@ For working on code.
 - **improve-codebase-architecture**: find deepening opportunities and grill through the one you pick.
 - **mode-engineering**: work on code for the session, with the engineering and stack skills in reach.
 - **mode-engineering-help**: ask which skill or flow fits your situation in engineering mode.
-- **pr**: write a PR body.
+- **pr**: write a PR's title and body and open it, or write it to a file when you lack permission to open it.
+- **principle-attack-the-premise** _(reference)_: after two failed fixes that share one premise, test the premise.
 - **principle-boundary-discipline** _(reference)_: validate at system boundaries, trust types inside.
+- **principle-build-the-lever** _(reference)_: build the script or check that does the work or proves it.
 - **principle-exhaust-the-design-space** _(reference)_: prototype competing designs for a decision with no precedent.
 - **principle-experience-first** _(reference)_: choose user delight over implementation convenience.
+- **principle-explain-the-number** _(reference)_: explain what limits a measured number before trusting it.
 - **principle-fix-root-causes** _(reference)_: fix a bug where the system first went wrong.
 - **principle-foundational-thinking** _(reference)_: get the data structures right before writing logic.
 - **principle-laziness-protocol** _(reference)_: bias toward deletion and the smallest change.
@@ -95,6 +94,7 @@ For working on code.
 - **principle-outcome-oriented-execution** _(reference)_: converge on the target architecture without throwaway compatibility code.
 - **principle-redesign-from-first-principles** _(reference)_: redesign as if a new requirement was there from day one.
 - **principle-separate-before-serializing-shared-state** _(reference)_: remove shared writes before serializing them.
+- **principle-sequence-verifiable-units** _(reference)_: break multi-step work into units that each end in a check.
 - **principle-subtract-before-you-add** _(reference)_: remove dead weight before building.
 - **principle-test-behavior-not-implementation** _(reference)_: assert what users can observe.
 - **principle-type-system-discipline** _(reference)_: make illegal states unrepresentable.

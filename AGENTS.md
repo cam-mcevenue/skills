@@ -18,12 +18,12 @@ Cameron McEvenue's skills, installed into other projects with `npx skills add ca
 Agents never load a skill on their own: every skill sets `disable-model-invocation: true`, and its `agents/openai.yaml` sets `allow_implicit_invocation: false`. Skills reach each other as files instead:
 
 - **Names in double brackets.** A skill names another in double brackets ("build it with [[tdd]]"), and `[[ ]]` means nothing else: bold stays free for terms and lead-ins. A skill is never called through the Skill tool or a `../` link.
-- **`core-skills`** (in `core`) is the one place that says where skills live: the path rule, the read rule, what to do when a skill isn't installed, and triggers for the core skills that come up partway through other work.
-- **A mode** is a way of working, such as `mode-engineering`: it reads `core-skills`, then holds its **playbooks**, the main way work runs: step lists in its `playbooks/` folder, one per kind of task, that name skills in double brackets. Beside them sit the kickoff rule for agents it starts, and triggers only for skills no playbook or command reaches, such as the stack skills. A mode whose steps are specific to one business, such as `mode-finance`, follows **procedures** kept in its area's `_ai-docs/` instead. A mode that works in an area documents the area's fixed layout in its `DIRECTORY-LAYOUT.md`. Agents a mode starts read its `worker.md`. A category has at most one mode, with a `mode-<name>-help` beside it; `core` and `stack-*` have none.
+- **`mode-base`** (in `core`) is what every mode builds on, and the one place that says where skills live: the operator, the path rule, the read rule, what to do when a skill isn't installed, the docs folder, and triggers and principles for every mode. It is not a mode itself: it has no command and no playbooks.
+- **A mode** is a way of working, such as `mode-engineering`: it reads `mode-base`, then holds its **playbooks**, the main way work runs: step lists in its `playbooks/` folder, one per kind of task, that name skills in double brackets. Beside them sit the kickoff rule for agents it starts, and triggers only for skills no playbook or command reaches, such as the stack skills. A mode whose steps are specific to one business, such as `mode-finance`, follows **procedures** kept in its area's `_ai-docs/` instead. A mode that works in an area documents the area's fixed layout in its `DIRECTORY-LAYOUT.md`. It names its **docs folder**. Agents a mode starts read its `worker.md`. A category has at most one mode, with a `mode-<name>-help` beside it; `core` and `stack-*` have none.
 - **Triggers** read `<situation> → [[<name>]]`: one per branch, leading word first.
-- **The conditional read.** A core skill that names another opens with "If `../core-skills/SKILL.md` isn't already in this session, read it first." Skills outside `core` skip it: they run only under a mode.
+- **Only modes load the base.** A mode and its `worker.md` read `mode-base` first; no other skill does. Skills run only under a mode: one typed on its own can't resolve the skills it names.
 - **Reference skills** with no command of their own also set `user-invocable: false`.
-- **The operator.** Skills call the person running the agent the **operator**, as `core-skills` defines it, so **user** keeps its product meaning: the people who use what's built.
+- **The operator.** Skills call the person running the agent the **operator**, as `mode-base` defines it, so **user** keeps its product meaning: the people who use what's built.
 
 ## Pull requests
 
@@ -80,7 +80,7 @@ Keep skills operational and concise; add supporting files only when the skill ne
 An own skill:
 
 1. Create `skills/<category>/<skill>/SKILL.md` and its `agents/openai.yaml` (see Modes and lookup).
-2. Reach it. A skill the user starts needs nothing more: its command reaches it. Otherwise, a core skill that comes up partway through other work gets a trigger in `core-skills`; any other skill joins a playbook step, or gets a trigger in its category's mode when nothing else reaches it, as with a stack skill.
+2. Reach it. A skill the user starts needs nothing more: its command reaches it. Otherwise, a core skill that comes up partway through other work gets a trigger in `mode-base`; any other skill joins a playbook step, or gets a trigger in its category's mode when nothing else reaches it, as with a stack skill.
 3. Add it to its group in `marketplace.json`.
 4. Add it to its category's list in `README.md`.
 

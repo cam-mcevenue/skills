@@ -1,18 +1,17 @@
 ---
 name: area-create
-description: "Scaffold a new area in work/<area>/: its _ai-docs/ router and glossary, its _inbox/ and _scratchpad/, and its line in work/ROUTER.md."
+description: "Scaffold a new area in work/<area>/: its _ai-docs/ router and glossary, its _inbox/ and _tmp/, and its line in work/ROUTER.md."
 disable-model-invocation: true
 ---
 
 # Area Create
 
-If `../core-skills/SKILL.md` isn't already in this session, read it first. An area is defined in its areas branch.
+[[areas]] defines an area and its layout.
 
 ## 1. Gather
 
-- `ai-docs/ROUTER.md` must exist. If it doesn't, stop and tell the operator to run `/ai-docs-setup` first.
 - **Name**: the folder name, lowercase and hyphenated (`finance`, `client-work`). It must not already exist under `work/`. Ask for one if the operator hasn't given it.
-- **Purpose**: one sentence on what the area holds and when an agent should open it. It lives in the `work/ROUTER.md` line only; the area's own files start with just a heading.
+- **Purpose**: one sentence on what the area holds and when an agent should open it. It lives in the `work/ROUTER.md` line only; the area's own files start with just a heading. Give alternative name suggestions if you think there is a better fit.
 
 ## 2. Present and confirm
 
@@ -36,15 +35,15 @@ Show the operator the drafts from step 3, and every change outside the area fold
 ## Language
 ```
 
-**`work/<name>/_inbox/.gitkeep`** and **`work/<name>/_scratchpad/.gitkeep`**, empty, so both folders exist in every clone.
+**`work/<name>/_inbox/.gitkeep`** and **`work/<name>/_tmp/.gitkeep`**, empty, so both folders exist in every clone.
 
 **`.gitignore`**: add whichever of these lines are missing, so everything else in those folders stays out of git:
 
 ```text
 work/*/_inbox/*
 !work/*/_inbox/.gitkeep
-work/*/_scratchpad/*
-!work/*/_scratchpad/.gitkeep
+work/*/_tmp/*
+!work/*/_tmp/.gitkeep
 ```
 
 **`work/ROUTER.md`**: add the area's line under `## Areas`:
@@ -71,12 +70,6 @@ For the first area, create `work/` itself first:
   # Work
 
   ## Language
-  ```
-
-- **`ai-docs/ROUTER.md`** gets a line for it:
-
-  ```md
-  - [work/](../work/ROUTER.md): the areas of work outside the code. Open when a task is in one.
   ```
 
 An `_adrs/` folder, the area's or `work/`'s, comes later, with its first ADR.

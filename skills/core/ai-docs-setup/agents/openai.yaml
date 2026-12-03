@@ -1,5 +1,0 @@
-interface:
-  display_name: "AI Docs Setup"
-  short_description: "Scaffold ai-docs/ at the repo root"
-policy:
-  allow_implicit_invocation: false

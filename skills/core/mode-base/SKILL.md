@@ -1,11 +1,13 @@
 ---
-name: core-skills
-description: Where skills live, and when to read the core ones. Read by modes, workers and other skills.
+name: mode-base
+description: What every mode builds on: the operator, where skills and docs live, and the core triggers and principles. Read first by every mode and its workers.
 disable-model-invocation: true
 user-invocable: false
 ---
 
-# Core skills
+# Mode base
+
+Every mode, and every agent a mode starts, reads this first. Skills run only under a mode.
 
 The **operator** is the person running this session: they decide, approve and answer questions.
 
@@ -13,12 +15,13 @@ Bundled skills named in double brackets, like [[tdd]], are files: read `../<name
 
 A skill missing from disk isn't installed. In the main session, tell the operator once and ask: install it and retry, or carry on without it. As a worker, carry on and name the missing skill in your report.
 
-## Branches
+## Docs
 
-Find the branch your work is in, then read its file in this skill's folder. Each names its **docs folder**, where what agents know about that work lives; those docs override a skill where the two conflict. A branch's principles add to the ones below.
+Your **docs folder** holds what agents know about your work: the one your mode names. Start at its `ROUTER.md`. Its docs override a skill where the two conflict.
 
-- **The repo and its code** → `CODE.md`
-- **An area**: a mode that works in one, or anything under `work/` → `AREAS.md`
+Assume your environment is ephemeral: the next agent to work in this repo may start on another machine, with none of this one's state. Save nothing to your agent's memory or anywhere outside the repo. What should outlast the session goes in your docs folder.
+
+Your **temp folder** is the `_tmp/` your mode names: throwaway files for this session, such as intermediate output, one-off scripts and drafts. Nothing in it is knowledge or a result, and it can be cleared at any time; anything worth keeping moves to the docs folder or a work folder. No router lists it. If it doesn't exist, create it with an empty `.gitkeep`, and add `<folder>/*` and `!<folder>/.gitkeep` to `.gitignore` if they're missing.
 
 ## Triggers
 
@@ -28,7 +31,7 @@ Find the branch your work is in, then read its file in this skill's folder. Each
 
 ## Principles
 
-Each entry names when it applies. Each is the **principle-<title>** skill, with the title in kebab case, hyphens kept and other punctuation dropped. Read a principle in full before you apply it. A branch or a mode can list more.
+Each entry names when it applies. Each is the **principle-<title>** skill, with the title in kebab case, hyphens kept and other punctuation dropped. Read a principle in full before you apply it. A mode can list more.
 
 In your final report, name each principle that shaped a decision and the choice it changed. Cite only principles you read this session.
 

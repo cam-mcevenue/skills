@@ -19,7 +19,7 @@ work/prose/
 │       ├── styles/
 │       └── examples/
 ├── _inbox/
-├── _scratchpad/
+├── _tmp/
 └── <content-type>/
     └── <slug>/                 # one piece's working files and finals
 ```
