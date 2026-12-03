@@ -1,6 +1,6 @@
 ---
 name: mode-base
-description: What every mode builds on: the operator, where skills and docs live, and the core triggers and principles. Read first by every mode and its workers.
+description: "What every mode builds on: the operator, where skills and docs live, and the core triggers and principles. Read first by every mode and its workers."
 disable-model-invocation: true
 user-invocable: false
 ---
