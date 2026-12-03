@@ -6,7 +6,9 @@ disable-model-invocation: true
 
 # Engineering mode
 
-If `../core-skills/SKILL.md` isn't already in this session, read it first. It says where skills live.
+Read `../mode-base/SKILL.md` from this skill's folder first, unless it's already in this session. It says where skills live.
+
+Your docs folder is `ai-docs/` at the repo root: what agents know about the repo and its code. If it doesn't exist when you first write to it, create it with its `ROUTER.md` and `GLOSSARY.md`, in the formats [[domain-modeling]] gives. Your temp folder is `ai-docs/_tmp/`.
 
 ## Rules
 
@@ -15,8 +17,12 @@ If `../core-skills/SKILL.md` isn't already in this session, read it first. It sa
 
 ## Principles
 
-These add to the principles in [[core-skills]], under its rules.
+These add to the principles in [[mode-base]], under its rules.
 
+- **Explain the Number.** Before you measure, and before you trust, report or act on a number you measured.
+- **Attack the Premise.** Two or more fixes that share one premise have failed the same check.
+- **Build the Lever.** Any non-trivial work: build the script or check that does it or proves it.
+- **Sequence Verifiable Units.** Multi-step work: sweeps, migrations, runs of similar edits.
 - **Type System Discipline.** Designing types or a signature.
 - **Boundary Discipline.** Wiring validation, error handling or an adapter where data enters the process.
 - **Model the Domain.** Stateful logic, or code that branches a lot or repeats a shape assumption across files: encode it in a code structure.

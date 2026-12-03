@@ -5,8 +5,6 @@ argument-hint: "What will the next session be used for? Ask to start it now to l
 disable-model-invocation: true
 ---
 
-If `../core-skills/SKILL.md` isn't already in this session, read it first.
-
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the operator's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace.
 
 Open the document with the skills the next agent should read:

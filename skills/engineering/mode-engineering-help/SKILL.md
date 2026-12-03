@@ -12,7 +12,7 @@ Before stating what a skill does or recommending a step be skipped, read that sk
 
 ## Start a session
 
-Type **`/mode-engineering`** at the start of a session on code. It reads [[core-skills]], then matches each task to a playbook below. To take full control of a session instead, type a skill's command yourself. Keep to one mode per session; to switch, **`/handoff`** to a fresh one. A stack skill that isn't installed is named once, with the choice to install it or carry on.
+Type **`/mode-engineering`** at the start of a session on code. It reads [[mode-base]], then matches each task to a playbook below. To take full control of a session instead, type a skill's command yourself. Keep to one mode per session; to switch, **`/handoff`** to a fresh one. A stack skill that isn't installed is named once, with the choice to install it or carry on.
 
 ## Playbooks
 
@@ -73,6 +73,6 @@ Off the playbooks entirely.
 - **`/unslop`**: cut AI tells from a piece of writing.
 - **`/writing-for-agents`** is the reference for writing documents agents consume: skills, AGENTS.md, pointed-at docs.
 
-## Precondition
+## Setup
 
-**`/ai-docs-setup`**: run once per repo to scaffold `ai-docs/`, the glossary, routers and ADRs the other skills read and write. Issues go to GitHub through `use-issue-tracker`, with nothing to configure.
+Nothing to run first. The mode creates `ai-docs/`, the glossary, routers and ADRs the other skills read and write, the first time it needs them. Issues go to GitHub through `use-issue-tracker`, which sets up the repo's context file and labels the first time it files one.

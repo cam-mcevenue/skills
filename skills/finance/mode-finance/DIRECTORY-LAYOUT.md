@@ -22,7 +22,7 @@ work/finance/
 │   │   └── archive/
 │   └── resources/
 ├── _inbox/
-├── _scratchpad/
+├── _tmp/
 ├── ledger-exports/
 │   ├── current/        # gitignored
 │   └── snapshots/      # gitignored

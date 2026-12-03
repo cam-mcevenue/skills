@@ -20,8 +20,6 @@ A person or organization that places orders.
 _Avoid_: Client, buyer, account
 ```
 
-The root glossary is headed `# Glossary`.
-
 ## Rules
 
 - **Be opinionated.** When multiple words exist for the same concept, pick the best one and list the others under `_Avoid_`.
@@ -32,4 +30,4 @@ The root glossary is headed `# Glossary`.
 
 ## Which glossary
 
-A term lives in exactly one glossary: the one in the docs folder whose work uses it. A term that means the same thing across a branch goes in the branch's shared glossary, when it has one; otherwise one docs folder defines it and the others link to it. A word that means different things in each folder is defined in each, and left out of the shared glossary.
+A term lives in exactly one glossary: the one in the docs folder whose work uses it. A term that means the same thing across several docs folders goes in the shared glossary that covers them, when one exists; otherwise one docs folder defines it and the others link to it. A word that means different things in each folder is defined in each, and left out of the shared glossary.

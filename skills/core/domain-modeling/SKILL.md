@@ -10,8 +10,6 @@ Actively build and sharpen the project's domain model as you design. This is the
 
 ## File structure
 
-If `../core-skills/SKILL.md` isn't already in this session, read it first: the branch your work is in names its docs folder.
-
 ```
 <docs folder>/
 ├── ROUTER.md          entry point
@@ -20,7 +18,7 @@ If `../core-skills/SKILL.md` isn't already in this session, read it first: the b
 └── bookkeeping/       an ordinary subfolder
 ```
 
-Work in the docs folder of the branch the topic belongs to; if it's unclear, ask. If that folder doesn't exist yet, stop and say so: its branch says what creates it.
+Work in the docs folder the topic belongs to: usually yours, the one your mode names; if it's unclear, ask. If that folder doesn't exist yet, create it as your mode says; if your mode doesn't say, stop and say so.
 
 ## During the session
 
