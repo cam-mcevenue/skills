@@ -41,7 +41,7 @@ Examples:
 ## stdin, flags, and pipelines
 
 - Accept stdin where it makes sense (e.g. `cat config.json | mycli config import --stdin`).
-- Avoid odd positional ordering and avoid falling back to interactive prompts for missing values.
+- Avoid odd positional ordering.
 - Support chaining: `mycli deploy --env staging --tag $(mycli build --output tag-only)`.
 
 ## Fail fast with actionable errors
